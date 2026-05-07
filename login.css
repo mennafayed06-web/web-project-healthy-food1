@@ -1,0 +1,137 @@
+*{
+  margin:0; padding:0; box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#f9f9f9; 
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  overflow-x:hidden;
+}
+
+
+.bg-shape{
+  position:absolute; width:300px; height:300px;
+  border-radius:50%; background:#f8b400;
+  filter:blur(60px); opacity: 0.2; z-index: -1;
+}
+.top-right{ top:-100px; right:-80px; }
+.bottom-left{ bottom:-100px; left:-80px; }
+
+.container{
+  width: 100%;
+  max-width: 1100px; 
+  background: #fff;
+  border-radius: 30px;
+  display: flex;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+  overflow: hidden; 
+  min-height: 700px;
+}
+
+.left-side{
+  width: 50%;
+  position: relative;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fff;
+}
+
+
+.left-content h1{
+  font-size: 45px; line-height: 1.2; margin-bottom: 20px; color: black;
+}
+.left-content h1 span{ color: #ff4d4f; text-shadow: 1px 1px 2px rgba(0,0,0,0.1); }
+.left-content p{ font-size: 18px; opacity: 0.9; color: black; }
+
+/* كروت الميزات */
+.feature-cards{ display: flex; flex-direction: column; gap: 15px; }
+.feature{
+  background: rgba(255, 255, 255, 0.378);
+  backdrop-filter: blur(10px);
+  padding: 15px; border-radius: 15px;
+  display: flex; align-items: center; gap: 15px;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+.icon{
+  width: 40px; height: 40px; border-radius: 50%;
+  display: flex; justify-content: center; align-items: center; background: #fff;
+}
+.green i{ color: #2dbd59; } .orange i{ color: #ff9f1a; } .red i{ color: #ff4d4f; }
+.feature h4{ font-size: 15px; color: #fff; }
+.feature span{ font-size: 12px; opacity: 0.8; }
+
+
+.right-side{
+  width: 50%;
+  padding: 40px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo img { max-width: 120px; margin-bottom: 10px; border-radius: 10px; margin-left: 160px; }
+.right-side h2{ font-size: 32px; color: #333; margin-bottom: 5px; }
+.subtitle{ color: #777; font-size: 14px; margin-bottom: 30px; }
+
+.input-group{ margin-bottom: 15px; }
+.input-group label{ display: block; font-size: 14px; margin-bottom: 5px; font-weight: 500; }
+.input-box{
+  height: 50px; border: 1px solid #eee; border-radius: 12px;
+  display: flex; align-items: center; padding: 0 15px; background: #fcfcfc;
+}
+.input-box input{
+  width: 100%; border: none; outline: none; background: none;
+  padding-left: 10px; font-family: inherit;
+}
+
+.options{
+  display: flex; justify-content: space-between; font-size: 12px; margin: 15px 0;
+}
+.signup-btn, .skip-btn, .google-btn{
+  width: 100%; height: 50px; border-radius: 12px; font-weight: 600; cursor: pointer;
+}
+.signup-btn{ background: #ff4d4f; color: #fff; border: none; }
+.skip-btn{ margin-top: 10px; border: 1px solid #eee; background: #fff; color: #333; }
+.divider{ margin: 20px 0; text-align: center; font-size: 12px; color: #999; position: relative; }
+.google-btn{
+  border: 1px solid #eee; background: #fff;
+  display: flex; justify-content: center; align-items: center; gap: 10px; font-weight: 500;
+}
+.google-btn img{ width: 20px; }
+
+
+@media(max-width: 900px){
+  .container{ flex-direction: column; max-width: 500px; }
+  .left-side, .right-side{ width: 100%; padding: 30px; }
+  .left-side{ min-height: 300px; }
+}
+.image-side {
+    position: relative;
+    z-index: 1;
+}
+
+.main-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    z-index: -2; 
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 196, 0, 0.1); 
+    z-index: -1; }

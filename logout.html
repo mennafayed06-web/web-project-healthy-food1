@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Logout Modal</title>
+<link rel="stylesheet" href="logout.css">
+</head>
+
+<body>
+
+<div class="modal">
+    <div class="close">✕</div>
+    
+
+    <h2>Are you logging out?</h2>
+
+    <p>
+        You can always log back in at any time. If you just want to switch accounts,
+        you can <span>add another account</span>.
+    </p>
+
+    <div class="buttons">
+        <button class="cancel">Cancel</button>
+        <button class="logout">Log out</button>
+    </div>
+</div>
+
+<script>
+    const goHome=()=>window.location.href="index.html";
+    document.querySelector(".cancel").onclick=goHome;
+    document.querySelector(".close").onclick=goHome;
+    document.querySelector(".logout").onclick=()=>{localStorage.setItem("isLoggedIn","false");goHome();};
+</script>
+</body>
+</html>

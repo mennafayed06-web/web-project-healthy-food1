@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+    --bg-color: #fcf5ec; /* Warm beige */
+    --text-main: #333333;
+    --text-light: #777777;
+    --primary-color: #ef4f41; /* Orange/Red */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: transparent;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+header nav {
+    display: flex;
+    gap: 30px;
+}
+
+.auth-actions{display:flex;gap:10px;align-items:center;}
+.login-link,.auth-actions .logout{padding:6px 14px;border-radius:18px;font-size:14px;font-weight:600;border:1px solid var(--primary-color);color:var(--primary-color);background:#fff;cursor:pointer;text-decoration:none;}
+.auth-actions .logout{background:var(--primary-color);color:#fff;}
+
+header nav a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: var(--primary-color);
+}
+
+/* Hero Section / Home */
+#home {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #fcf5ec;
+    background-image: url('ui.jpg');
+    background-size: cover;
+    background-position: center top;
+}
+
+.hero-text {
+    position: absolute;
+    top: 35%;
+    left: 8%;
+    max-width: 500px;
+    z-index: 10;
+}
+
+#home h2 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: var(--text-main);
+}
+
+#home h2 span {
+    color: var(--primary-color);
+}
+
+#home p {
+    font-size: 16px;
+    color: var(--text-main);
+    margin-bottom: 40px;
+    font-weight: 500;
+}
+
+#home button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(239, 79, 65, 0.3);
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+#home button:hover {
+    background-color: #d84235;
+    transform: translateY(-3px);
+}
+
+/* Menu Section */
+#menu { padding: 40px 8%; text-align: center; }
+#menu h2 { font-size: 36px; margin-bottom: 60px; }
+
+.menu-cards {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.card {
+    flex: 1;
+    background: #fff;
+    border-radius: 20px;
+    padding: 0 20px 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+.card:hover { transform: translateY(-5px); }
+
+.card img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-top: -50px;
+    border: 6px solid #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3 { margin-top: 15px; font-size: 20px; }
+.card p { color: var(--text-light); font-size: 14px; }
+
+/* About & Contact Basics */
+#about, #contact {
+    padding: 40px 8%;
+    text-align: center;
+}
+
+#about p, #contact p {
+    max-width: 600px;
+    margin: 0 auto 10px;
+    color: var(--text-light);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: white;
+    margin-top: 40px;
+}
